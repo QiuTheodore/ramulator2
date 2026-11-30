@@ -12,13 +12,13 @@ This project optimizes the execution performance of Ramulator 2.0 (v2.0a) while 
 
 ## Performance Results
 
-Six alternating runs per implementation and workload; median wall-clock time reported.
+Final reproducibility benchmark: six alternating runs per implementation and workload; median wall-clock time reported.
 
 | Workload | Original | Optimized | Speedup | Runtime Reduction |
 |---|---:|---:|---:|---:|
-| Unique Memory | 4.985 s | 2.940 s | **1.696x** | 41.0% |
-| Mixed Memory | 0.680 s | 0.435 s | **1.563x** | 36.0% |
-| Write Mix | 1.710 s | 1.055 s | **1.621x** | 38.3% |
+| Unique Memory | 5.222 s | 3.019 s | **1.730x** | 42.2% |
+| Mixed Memory | 0.693 s | 0.450 s | **1.541x** | 35.1% |
+| Write Mix | 1.856 s | 1.152 s | **1.612x** | 37.9% |
 
 All benchmarks use synthetic workloads.
 
